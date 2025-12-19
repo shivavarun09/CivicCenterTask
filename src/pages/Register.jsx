@@ -39,7 +39,7 @@ export default function Register() {
       setLoading(true);
 
       await axios.post(
-        "http://localhost:5000/user/register",
+        "https://civiccenterbackend.onrender.com/user/register",
         formData
       );
 
